@@ -1,5 +1,5 @@
-# smart-ai-detection-system
- full-stack, real-time fraud detection platform with AI risk scoring, transaction monitoring, alert management, detection rules, and a live transaction simulator. Built with a dark operations-room UI and INR (₹) currency throughout.
+SentinelAI — AI Fraud Detection System
+A full-stack, real-time fraud detection platform with AI risk scoring, transaction monitoring, alert management, detection rules, and a live transaction simulator. Built with a dark operations-room UI and INR (₹) currency throughout.
 
 Unsupported image
 
